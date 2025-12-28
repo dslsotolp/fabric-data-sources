@@ -1,0 +1,238 @@
+﻿Result ID,Target last name,Target first name,Target ID,Group name,Activity,Evaluation start date,Evaluation end date,Evaluation completed date,Appropriateness of Supervision (Numerical Answer),Enthusiasm & Rapport (Numerical Answer),Feedback Quality & Frequency (Numerical Answer),Availability & Approachability (Numerical Answer),Role Model as a Teacher (Numerical Answer),Formal (Scheduled) Teaching Skills (Numerical Answer),Clinical (Bedside/OR/Clinic/On-call) Teaching Skills (Numerical Answer),"Supports an Environment of Diversity, Equity & Inclusion (Numerical Answer)","Did you identify any issues with respect to professionalism including but not limited to harassment, bullying or intimidation?",*If yes - please describe your experience:,Overall assessment: (Numerical Answer),Do you think this teacher should be considered for a teaching award?
+1234701,Lee,Sarah,A1241,Internal Medicine,Respirology Consults,2023-09-01,2023-09-14,2023-09-20,5,5,5,3,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234702,Jones,George,A1242,Orthopedic Surgery,Trauma Follow-up,2023-08-10,2023-08-24,2023-08-30,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234703,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Obstetric - PLC,2024-02-10,2024-02-10,2024-02-12,5,5,5,5,5,No Data,5,No Data,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234704,Scarlet,Emily,A1243,Neurology,Stroke Service,2023-11-01,2023-11-14,2023-11-20,4,4,5,5,4,4,5,5,"No, there were no professionalism issues",,4,
+1234705,Doe,John,A1234,FM,Pediatrics PLC,2024-03-01,2024-03-28,2024-04-05,4,5,5,5,5,5,5,No Data,"No, there were no professionalism issues",,5,
+1234706,Wilson,Patrick,A1244,Obstetrics & Gynecology,Labour and Delivery,2023-07-01,2023-07-28,2023-08-02,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234707,Lane,Mary,A1235,ER (CCFP),Emergency,2023-12-20,2023-12-20,2024-01-05,2,5,1,4,3,No Data,4,5,"No, there were no professionalism issues",,4,
+1234708,Lee,Sarah,A1241,Internal Medicine,Respirology Consults,2023-10-01,2023-10-14,2023-10-18,5,5,4,2,5,5,5,5,"No, there were no professionalism issues",,4,
+1234708,Lee,Sarah,A1241,Internal Medicine,Respirology Consults,2023-10-01,2023-10-14,2023-10-18,5,5,4,2,5,5,5,5,"No, there were no professionalism issues",,4,
+1234709,Brown,Bruce,A1238,Int Med Postgrad,Cardiac Care Unit Purple,2024-02-15,2024-02-22,2024-03-01,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234710,Jones,George,A1242,Orthopedic Surgery,Elective - Hip & Knee,2023-09-05,2023-10-02,2023-10-10,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234711,Anson,Claire,A1240,Family Practice Anesthesia,FPA Adult Anesthesia PLC,2024-01-15,2024-01-15,2024-02-01,5,5,5,5,5,No Data,5,5,"No, there were no professionalism issues",,5,
+1234712,Scarlet,Emily,A1243,Neurology,Neurology Consults,2023-12-05,2023-12-19,2024-01-05,3,4,4,4,4,4,4,4,"No, there were no professionalism issues",,4,
+1234713,Smith,Peter,A1237,Cardiology,Cardiac Rehab & Wellness,2024-01-10,2024-02-05,2024-02-12,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234714,Wilson,Patrick,A1244,Obstetrics & Gynecology,Gynecology Clinic,2023-08-15,2023-09-12,2023-09-15,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234715,Lee,Sarah,A1241,Internal Medicine,ICU Rotation,2023-11-20,2023-12-17,2023-12-22,5,5,5,4,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234716,Doe,John,A1234,Peds (Core),Normal Newborn (CBD),2023-12-05,2023-12-18,2023-12-24,4,4,4,4,4,4,4,4,"No, there were no professionalism issues",,4,
+1234717,Jones,George,A1242,Orthopedic Surgery,Trauma Follow-up,45240,45254,45261,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234718,Lane,Mary,A1235,ER (CCFP),Emergency,45293,45293,45306,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234719,Scarlet,Emily,A1243,Neurology,Stroke Service,45306,45319,45327,4,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234720,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Vascular-PLC,45356,45356,45363,2,4,1,5,4,No Data,4,No Data,"No, there were no professionalism issues",,4,
+1234721,Wilson,Patrick,A1244,Obstetrics & Gynecology,Labour and Delivery,45209,45236,45242,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234722,Lee,Sarah,A1241,Internal Medicine,Respirology Consults,45296,45310,45316,5,5,5,3,5,5,5,5,"No, there were no professionalism issues",,5,
+1234723,Brown,Bruce,A1238,Cardiology,Ward FHH,45352,45379,45384,3,3,3,3,3,3,3,3,"No, there were no professionalism issues",,3,
+1234724,Jones,George,A1242,Orthopedic Surgery,Elective - Hip & Knee,45306,45333,45340,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234725,Snow,Ken,A1239,Diag & Clinical Path,Anatomic pathology signout DSC,45342,45342,45349,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234726,Scarlet,Emily,A1243,Neurology,Neurology Consults,45332,45346,45352,3,2,3,3,2,3,3,4,"Yes, there were professionalism issues",Dismissive of resident questions during rounds.,3,
+1234727,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Adult - Peter Lougheed Centre - Foundations,45323,45323,45361,2,5,5,4,5,5,5,5,"No, there were no professionalism issues",,5,
+1234728,Wilson,Patrick,A1244,Obstetrics & Gynecology,Gynecology Clinic,45261,45274,45296,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234729,Doe,John,A1234,Peds (Core),JR Consult PLC (CBD),45184,45211,45219,3,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234730,Lee,Sarah,A1241,Internal Medicine,ICU Rotation,45323,45350,45356,4,5,5,5,4,5,5,5,"No, there were no professionalism issues",,5,
+1234731,Lane,Mary,A1235,ER (CCFP),Emergency,2024-02-14,2024-02-14,2024-02-28,2,5,2,4,4,No Data,4,5,"No, there were no professionalism issues",,4,
+1234732,Jones,George,A1242,Orthopedic Surgery,Trauma Follow-up,2024-03-01,2024-03-14,2024-03-20,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234733,Scarlet,Emily,A1243,Neurology,Stroke Service,2024-03-15,2024-03-28,2024-04-05,4,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234734,Smith,Peter,A1237,Cardiology,Cardiac Rehab & Wellness,2024-03-01,2024-03-28,2024-04-10,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234735,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Regional - PLC,2024-03-10,2024-03-10,2024-04-05,2,5,5,5,5,No Data,4,No Data,"No, there were no professionalism issues",,5,
+1234736,Wilson,Patrick,A1244,Obstetrics & Gynecology,Labour and Delivery,2024-01-10,2024-02-06,2024-02-12,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234737,Lee,Sarah,A1241,Internal Medicine,Respirology Consults,2024-03-05,2024-03-19,2024-03-25,5,5,5,3,5,5,5,5,"No, there were no professionalism issues",,5,
+1234738,Wayn,Mary,A1236,Diag & Mol Path,PGME Teacher Assessment,2024-01-15,2024-01-22,2024-01-25,,,,,,,,,,,,"Yes, they should be considered for a teaching award"
+1234739,Jones,George,A1242,Orthopedic Surgery,Elective - Hip & Knee,2024-04-01,2024-04-28,2024-05-05,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234740,Brown,Bruce,A1238,Int Med Postgrad,Cardiac Care Unit PLC,2024-01-20,2024-01-20,2024-01-20,3,3,3,3,3,3,3,3,"No, there were no professionalism issues",,3,
+1234741,Doe,John,A1234,FM,FM-CHILD +,2023-11-15,2023-12-10,2023-12-12,4,5,5,4,5,5,5,No Data,"No, there were no professionalism issues",n/a,5,"Yes, they should be considered for a teaching award"
+1234742,Scarlet,Emily,A1243,Neurology,Neurology Consults,2024-04-01,2024-04-14,2024-04-20,4,4,4,4,4,4,4,4,"No, there were no professionalism issues",,4,
+1234743,Wilson,Patrick,A1244,Obstetrics & Gynecology,Gynecology Clinic,2024-02-15,2024-02-28,2024-03-05,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234744,Lane,Mary,A1235,ER (CCFP),Emergency,2024-03-15,2024-03-15,2024-03-30,2,5,1,4,5,5,5,5,"No, there were no professionalism issues",,5,
+1234745,Lee,Sarah,A1241,Internal Medicine,ICU Rotation,2024-04-01,2024-04-28,2024-05-05,5,5,5,4,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234746,Anson,Claire,A1240,Family Practice Anesthesia,FPA OB Anesthesia PLC,2024-02-20,2024-02-20,2024-03-10,2,5,5,4,5,No Data,5,No Data,"No, there were no professionalism issues",,5,
+1234747,Jones,George,A1242,Orthopedic Surgery,Trauma Follow-up,2024-05-01,2024-05-14,2024-05-20,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234747,Jones,George,A1242,Orthopedic Surgery,Trauma Follow-up,2024-05-01,2024-05-14,2024-05-20,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234748,Doe,John,A1234,Peds (Core),Elective (CBD),2023-12-01,2023-12-28,2024-01-05,3,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234749,Wilson,Patrick,A1244,Obstetrics & Gynecology,Labour and Delivery,2024-03-10,2024-04-06,2024-04-12,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234750,Scarlet,Emily,A1243,Neurology,Stroke Service,2024-05-01,2024-05-14,2024-05-20,4,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234751,Lee,Sarah,A1241,Internal Medicine,Respirology Consults,2024-05-05,2024-05-19,2024-05-25,5,5,5,3,5,5,5,5,"No, there were no professionalism issues",,5,
+1234752,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Obstetric - PLC,2024-04-05,2024-04-05,2024-04-07,5,5,5,5,5,No Data,5,No Data,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234753,Brown,Bruce,A1238,Int Med Postgrad,Cardiac Care Unit Purple,2024-04-01,2024-04-08,2024-05-01,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234754,Jones,George,A1242,Orthopedic Surgery,Elective - Hip & Knee,2024-06-01,2024-06-28,2024-07-05,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234755,Lane,Mary,A1235,ER (CCFP),Emergency,2024-04-10,2024-04-10,2024-04-25,2,5,2,4,4,No Data,4,5,"No, there were no professionalism issues",,4,
+1234756,Wilson,Patrick,A1244,Obstetrics & Gynecology,Gynecology Clinic,2024-04-01,2024-04-14,2024-04-20,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234757,Scarlet,Emily,A1243,Neurology,Neurology Consults,2024-06-01,2024-06-14,2024-06-20,4,4,4,4,4,4,4,4,"No, there were no professionalism issues",,4,
+1234758,Lee,Sarah,A1241,Internal Medicine,ICU Rotation,2024-06-01,2024-06-28,2024-07-05,5,5,5,4,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234759,Doe,John,A1234,FM,Pediatrics PLC,2024-05-01,2024-05-28,2024-06-05,4,4,4,4,4,4,4,4,"No, there were no professionalism issues",N/a,4,
+1234760,Smith,Peter,A1237,Cardiology,Cardiac Rehab & Wellness,2024-05-01,2024-05-28,2024-06-10,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234761,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Adult - Peter Lougheed Centre - Foundations,2024-04-15,2024-04-15,2024-05-20,2,5,5,4,5,5,5,5,"No, there were no professionalism issues",,5,
+1234762,Jones,George,A1242,Orthopedic Surgery,Trauma Follow-up,2024-07-01,2024-07-14,2024-07-20,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234763,Wilson,Patrick,A1244,Obstetrics & Gynecology,Labour and Delivery,2024-05-10,2024-06-06,2024-06-12,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234764,Scarlet,Emily,A1243,Neurology,Stroke Service,2024-07-01,2024-07-14,2024-07-20,4,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234765,Lane,Mary,A1235,ER (CCFP),Emergency,2024-05-15,2024-05-15,2024-05-30,2,5,1,4,5,5,5,5,"No, there were no professionalism issues",,5,
+1234766,Lee,Sarah,A1241,Internal Medicine,Respirology Consults,2024-07-05,2024-07-19,2024-07-25,5,5,5,3,5,5,5,5,"No, there were no professionalism issues",,5,
+1234767,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Vascular-PLC,2024-06-10,2024-06-10,2024-06-19,2,4,1,5,4,No Data,4,No Data,"No, there were no professionalism issues",,4,
+1234768,Jones,George,A1242,Orthopedic Surgery,Elective - Hip & Knee,2024-08-01,2024-08-28,2024-09-05,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234769,Wilson,Patrick,A1244,Obstetrics & Gynecology,Gynecology Clinic,2024-06-01,2024-06-14,2024-06-20,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234770,Doe,John,A1234,Peds (Core),Normal Newborn (CBD),2024-06-15,2024-06-28,2024-07-05,4,5,5,4,5,4,4,4,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234771,Scarlet,Emily,A1243,Neurology,Neurology Consults,2024-08-01,2024-08-14,2024-08-20,4,4,4,4,4,4,4,4,"No, there were no professionalism issues",,4,
+1234772,Lee,Sarah,A1241,Internal Medicine,ICU Rotation,2024-08-01,2024-08-28,2024-09-05,5,5,5,4,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234773,Brown,Bruce,A1238,Cardiology,Ward FHH,2024-05-15,2024-06-12,2024-06-15,3,3,3,3,3,3,3,3,"No, there were no professionalism issues",,3,
+1234774,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Regional - PLC,2024-05-05,2024-05-05,2024-06-10,2,5,5,5,5,No Data,4,No Data,"No, there were no professionalism issues",,5,
+1234775,Jones,George,A1242,Orthopedic Surgery,Trauma Follow-up,2024-09-01,2024-09-14,2024-09-20,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234776,Wilson,Patrick,A1244,Obstetrics & Gynecology,Labour and Delivery,2024-07-10,2024-08-06,2024-08-12,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234777,Lane,Mary,A1235,ER (CCFP),Emergency,2024-06-10,2024-06-10,2024-06-25,2,4,2,3,4,No Data,4,5,"No, there were no professionalism issues",,4,
+1234778,Lee,Sarah,A1241,Internal Medicine,Respirology Consults,2024-09-05,2024-09-19,2024-09-25,5,5,5,3,5,5,5,5,"No, there were no professionalism issues",,5,
+1234779,Scarlet,Emily,A1243,Neurology,Stroke Service,2024-09-01,2024-09-14,2024-09-20,4,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234780,Anson,Claire,A1240,Family Practice Anesthesia,FPA OB Anesthesia PLC,2024-06-25,2024-06-25,2024-07-15,2,5,5,4,5,No Data,5,No Data,"No, there were no professionalism issues",,4,
+1234781,Jones,George,A1242,Orthopedic Surgery,Elective - Hip & Knee,2024-10-01,2024-10-28,2024-11-05,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234782,Wilson,Patrick,A1244,Obstetrics & Gynecology,Gynecology Clinic,2024-08-01,2024-08-14,2024-08-20,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234783,Doe,John,A1234,Peds (Core),JR Consult PLC (CBD),2024-07-01,2024-07-28,2024-08-15,3,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234784,Lee,Sarah,A1241,Internal Medicine,ICU Rotation,2024-10-01,2024-10-28,2024-11-05,5,5,5,4,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234785,Brown,Bruce,A1238,Int Med Postgrad,Cardiac Care Unit Purple,2024-06-01,2024-06-08,2024-07-15,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234786,Scarlet,Emily,A1243,Neurology,Neurology Consults,2024-10-01,2024-10-14,2024-10-20,4,4,4,4,4,4,4,4,"No, there were no professionalism issues",,4,
+1234787,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Adult - Peter Lougheed Centre - Foundations,2024-07-20,2024-07-20,2024-08-30,3,4,2,2,1,1,3,2,"Yes, there were professionalism issues",Lacked patience with junior staff.,2,
+1234787,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Adult - Peter Lougheed Centre - Foundations,2024-07-20,2024-07-20,2024-08-30,3,4,2,2,1,1,3,2,"Yes, there were professionalism issues",Lacked patience with junior staff.,2,
+1234788,Lane,Mary,A1235,ER (CCFP),Emergency,2024-07-15,2024-07-15,2024-07-30,2,5,3,3,5,4,5,5,"No, there were no professionalism issues",,5,
+1234789,Jones,George,A1242,Orthopedic Surgery,Trauma Follow-up,2024-11-01,2024-11-14,2024-11-20,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234790,Wilson,Patrick,A1244,Obstetrics & Gynecology,Labour and Delivery,2024-09-10,2024-10-06,2024-10-12,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234791,Lee,Sarah,A1241,Internal Medicine,Respirology Consults,2024-11-05,2024-11-19,2024-11-25,5,5,5,3,5,5,5,5,"No, there were no professionalism issues",,5,
+1234792,Smith,Peter,A1237,Cardiology,Cardiac Rehab & Wellness,2024-08-01,2024-08-28,2024-09-10,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234793,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Obstetric - PLC,2024-08-15,2024-08-15,2024-08-17,5,5,5,5,5,No Data,5,No Data,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234794,Scarlet,Emily,A1243,Neurology,Stroke Service,2024-11-01,2024-11-14,2024-11-20,4,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234795,Jones,George,A1242,Orthopedic Surgery,Elective - Hip & Knee,2024-12-01,2024-12-28,2025-01-05,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234796,Wayn,Mary,A1236,Diag & Mol Path,PGME Teacher Assessment,2024-05-10,2024-05-17,2024-05-20,,,,,,,,,,,,"Yes, they should be considered for a teaching award"
+1234797,Wilson,Patrick,A1244,Obstetrics & Gynecology,Gynecology Clinic,2024-10-01,2024-10-14,2024-10-20,5,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234798,Lee,Sarah,A1241,Internal Medicine,ICU Rotation,2024-12-01,2024-12-28,2025-01-05,5,5,5,4,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234799,Lane,Mary,A1235,ER (CCFP),Emergency,2024-08-20,2024-08-20,2024-09-05,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234800,Doe,John,A1234,FM,FM-CHILD +,2024-08-15,2024-09-10,2024-09-12,4,5,5,4,5,5,5,No Data,"No, there were no professionalism issues",n/a,5,"Yes, they should be considered for a teaching award"
+1234567,Doe,John,A1234,FM,Pediatrics PLC,2022-08-28,2022-09-24,2022-09-30,4,5,5,5,4,5,4,No Data,"Yes, there were professionalism issues",,4,
+1234568,Doe,John,A1234,FM,Pediatrics PLC,2022-08-28,2022-09-24,2022-09-30,4,5,5,5,4,5,4,No Data,"Yes, there were professionalism issues",,4,
+1234569,Doe,John,A1234,Peds (Core),Normal Newborn (CBD),04-Dec-23,17-Dec-23,17-Dec-23,4,4,5,4,5,4,4,4,"No, there were no professionalism issues",,4,
+1234570,Doe,John,A1234,Peds (Core),JR Consult PLC (CBD),23-Oct-23,19-Nov-23,11-Jan-24,3,5,5,5,5,5,5,5,"Yes, there were professionalism issues",,4,
+1234571,Doe,John,A1234,FM,FM-CHILD +,2022-12-18,2023-01-14,2023-01-16,4,5,5,4,5,5,5,No Data,"No, there were no professionalism issues",n/a,5,"Yes, they should be considered for a teaching award"
+1234572,Doe,John,A1234,FM,Pediatrics PLC,2024-01-15,11-Feb-24,06-Feb-24,4,4,4,4,4,4,4,4,"No, there were no professionalism issues",N/a,4,
+1234573,Doe,John,A1234,Peds (Core),Elective (CBD),15-Jan-24,11-Feb-24,11-Feb-24,3,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234574,Lane,Mary,A1235,ER (CCFP),Emergency,04-Jul-23,04-Jul-23,19-Jul-23,2,5,1,4,3,No Data,4,5,"No, there were no professionalism issues",,4,
+1234575,Lane,Mary,A1235,ER (CCFP),Emergency,24-Jul-23,24-Jul-23,29-Jul-23,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234576,Lane,Mary,A1235,ER (CCFP),Emergency,21-Aug-23,21-Aug-23,29-Oct-23,2,5,1,4,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234577,Lane,Mary,A1235,ER (CCFP),Emergency,2022-08-27,2022-08-27,2022-10-29,2,5,3,3,5,4,5,5,"No, there were no professionalism issues",,5,
+1234578,Wayn,Mary,A1236,Diag & Mol Path,PGME Teacher Assessment,18-Sep-23,24-Sep-23,28-Sep-23,,,,,,,,,,,,"Yes, they should be considered for a teaching award"
+1234579,Smith,Peter,A1237,Cardiology,Cardiac Rehab & Wellness,31-Jul-23,27-Aug-23,03-Oct-23,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",N/A,5,
+1234580,Brown,Bruce,A1238,Int Med Postgrad,Cardiac Care Unit Purple,2022-11-06,2022-11-12,2023-02-02,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",NA,5,"Yes, they should be considered for a teaching award"
+1234581,Brown,Bruce,A1238,Int Med Postgrad,Cardiac Care Unit Purple,13-Nov-23,19-Nov-23,18-Dec-23,2,5,5,No Data,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234582,Brown,Bruce,A1238,Int Med Postgrad,Cardiac Care Unit Purple,06-Nov-23,10-Nov-23,23-Nov-23,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",NA,5,"Yes, they should be considered for a teaching award"
+1234583,Brown,Bruce,A1238,Int Med Postgrad,Cardiac Care Unit PLC,2022-12-14,2022-12-14,2022-12-14,3,3,3,3,3,3,3,3,"No, there were no professionalism issues",,3,
+1234584,Brown,Bruce,A1238,Cardiology,Ward FHH,20-Nov-23,17-Dec-23,20-Dec-23,3,3,3,3,3,3,3,3,"No, there were no professionalism issues",,3,
+1234585,Brown,Bruce,A1238,Cardiology,Cardiac Rehab & Wellness,15-Jan-24,11-Feb-24,14-Feb-24,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234586,Snow,Ken,A1239,Diag & Clinical Path,Anatomic pathology signout DSC,15-Feb-24,15-Feb-24,22-Feb-24,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234587,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Adult - Peter Lougheed Centre,2022-07-07,2022-07-07,2022-07-09,4,5,1,5,5,5,4,No Data,"No, there were no professionalism issues",,3,
+1234588,Anson,Claire,A1240,Family Practice Anesthesia,FPA Adult Anesthesia PLC,18-Jul-23,18-Jul-23,04-Aug-23,5,5,5,5,5,No Data,5,5,"No, there were no professionalism issues",,5,
+1234589,Anson,Claire,A1240,Family Practice Anesthesia,FPA OB Anesthesia PLC,09-Aug-23,09-Aug-23,15-Aug-23,5,5,5,5,5,No Data,5,5,"No, there were no professionalism issues",,5,
+1234590,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Obstetric - PLC,10-Oct-23,10-Oct-23,11-Oct-23,5,5,5,5,5,No Data,5,No Data,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234591,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Regional - PLC,18-Oct-23,18-Oct-23,19-Nov-23,2,5,5,5,5,No Data,4,No Data,"No, there were no professionalism issues",,5,
+1234592,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Obstetric - PLC,25-Oct-23,25-Oct-23,11-Jan-24,2,5,1,4,4,5,5,5,"No, there were no professionalism issues",,4,
+1234593,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Obstetric - PLC,07-Nov-23,07-Nov-23,11-Jan-24,2,4,1,5,5,5,5,5,"No, there were no professionalism issues",,4,
+1234594,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Vascular-PLC,10-Nov-23,10-Nov-23,19-Nov-23,2,4,1,5,4,No Data,4,No Data,"No, there were no professionalism issues",,4,
+1234595,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Adult - Peter Lougheed Centre - Foundations,27-Nov-23,27-Nov-23,11-Jan-24,2,5,1,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234596,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Obstetric - PLC,01-Dec-23,01-Dec-23,02-Dec-23,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234597,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Adult - Peter Lougheed Centre - Foundations,12-Dec-23,12-Dec-23,11-Jan-24,2,5,5,4,5,5,5,5,"No, there were no professionalism issues",,4,
+1234598,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Adult - Peter Lougheed Centre - Foundations,2022-12-31,2022-12-31,2023-01-03,3,4,2,2,1,1,3,2,"Yes, there were professionalism issues",,2,
+1234599,Anson,Claire,A1240,Family Practice Anesthesia,FPA OB Anesthesia PLC,2023-01-16,2023-01-16,2023-01-18,2,5,5,4,5,No Data,5,No Data,"No, there were no professionalism issues",,5,
+1234600,Anson,Claire,A1240,Family Practice Anesthesia,FPA OB Anesthesia PLC,2023-01-22,2023-01-22,2023-02-11,2,5,5,4,5,No Data,5,No Data,"No, there were no professionalism issues",,4,
+1234601,Doe,John,A1234,FM,Pediatrics PLC,2023-03-12,2023-04-09,2023-04-15,4,5,5,5,5,4,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234602,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Obstetric - PLC,2023-02-15,2023-02-15,2023-03-01,5,5,5,5,5,No Data,5,No Data,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234603,Lane,Mary,A1235,ER (CCFP),Emergency,2022-11-10,2022-11-10,2022-11-25,2,4,3,4,4,5,4,5,"No, there were no professionalism issues",,4,
+1234604,Brown,Bruce,A1238,Int Med Postgrad,Cardiac Care Unit Purple,2023-05-20,2023-05-27,2023-06-10,3,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234605,Doe,John,A1234,Peds (Core),Normal Newborn (CBD),2023-08-01,2023-08-14,2023-08-20,4,4,4,4,4,4,4,4,"No, there were no professionalism issues",,4,
+1234606,Anson,Claire,A1240,Family Practice Anesthesia,FPA OB Anesthesia PLC,2023-06-12,2023-06-12,2023-06-14,5,5,5,5,5,No Data,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234607,Smith,Peter,A1237,Cardiology,Cardiac Rehab & Wellness,2023-09-05,2023-10-02,2023-10-15,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",N/A,5,"Yes, they should be considered for a teaching award"
+1234608,Lane,Mary,A1235,ER (CCFP),Emergency,2023-01-05,2023-01-05,2023-01-20,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234609,Snow,Ken,A1239,Diag & Clinical Path,Anatomic pathology signout DSC,2023-11-12,2023-11-12,2023-11-19,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234610,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Adult - Peter Lougheed Centre - Foundations,2023-04-10,2023-04-10,2023-05-15,2,5,1,4,5,5,5,5,"No, there were no professionalism issues",,5,
+1234611,Doe,John,A1234,FM,FM-CHILD +,2022-10-01,2022-10-28,2022-11-05,4,5,5,5,5,5,5,No Data,"No, there were no professionalism issues",,5,
+1234612,Brown,Bruce,A1238,Cardiology,Ward FHH,2023-02-14,2023-03-14,2023-03-18,3,3,2,3,3,3,3,3,"No, there were no professionalism issues",,3,
+1234613,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Vascular-PLC,2023-07-22,2023-07-22,2023-08-01,2,4,2,4,4,No Data,4,No Data,"No, there were no professionalism issues",,4,
+1234614,Wayn,Mary,A1236,Diag & Mol Path,PGME Teacher Assessment,2023-10-05,2023-10-12,2023-10-15,,,,,,,,,,,,"Yes, they should be considered for a teaching award"
+1234615,Lane,Mary,A1235,ER (CCFP),Emergency,2023-03-18,2023-03-18,2023-04-01,2,5,2,4,4,No Data,4,5,"No, there were no professionalism issues",,4,
+1234616,Brown,Bruce,A1238,Int Med Postgrad,Cardiac Care Unit Purple,2023-09-10,2023-09-17,2023-10-05,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234617,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Regional - PLC,2023-05-05,2023-05-05,2023-06-10,2,5,5,5,5,No Data,4,No Data,"No, there were no professionalism issues",,5,
+1234618,Doe,John,A1234,Peds (Core),JR Consult PLC (CBD),2023-11-01,2023-11-28,2024-01-15,3,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234619,Anson,Claire,A1240,Family Practice Anesthesia,FPA Adult Anesthesia PLC,2022-09-15,2022-09-15,2022-10-01,5,5,5,5,5,No Data,5,5,"No, there were no professionalism issues",,5,
+1234620,Smith,Peter,A1237,Cardiology,Cardiac Rehab & Wellness,2023-06-20,2023-07-18,2023-07-22,2,5,4,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234621,Brown,Bruce,A1238,Cardiology,Cardiac Rehab & Wellness,2024-01-05,2024-02-01,2024-02-10,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234622,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Adult - Peter Lougheed Centre,2022-12-10,2022-12-10,2022-12-12,4,5,1,5,5,5,4,No Data,"No, there were no professionalism issues",,4,
+1234623,Lane,Mary,A1235,ER (CCFP),Emergency,2023-08-12,2023-08-12,2023-08-25,2,3,1,3,3,4,3,4,"No, there were no professionalism issues",,3,
+1234624,Doe,John,A1234,FM,Pediatrics PLC,2023-06-15,2023-07-12,2023-07-18,4,4,4,4,4,4,4,4,"No, there were no professionalism issues",N/a,4,
+1234625,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Obstetric - PLC,2023-01-10,2023-01-10,2023-01-11,5,5,5,5,5,No Data,5,No Data,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234626,Snow,Ken,A1239,Diag & Clinical Path,Anatomic pathology signout DSC,2023-04-15,2023-04-15,2023-04-22,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234627,Brown,Bruce,A1238,Int Med Postgrad,Cardiac Care Unit Purple,2022-12-05,2022-12-12,2023-01-15,2,5,5,No Data,5,5,5,5,"No, there were no professionalism issues",,5,
+1234628,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Adult - Peter Lougheed Centre - Foundations,2023-11-15,2023-11-15,2023-12-20,2,5,5,4,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234629,Lane,Mary,A1235,ER (CCFP),Emergency,2022-09-05,2022-09-05,2022-09-20,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234630,Doe,John,A1234,FM,Pediatrics PLC,2022-11-15,2022-12-12,2022-12-18,4,5,4,5,4,5,4,No Data,"No, there were no professionalism issues",,4,
+1234631,Anson,Claire,A1240,Family Practice Anesthesia,FPA OB Anesthesia PLC,2023-03-20,2023-03-20,2023-04-10,2,5,5,4,5,No Data,5,No Data,"No, there were no professionalism issues",,5,
+1234632,Smith,Peter,A1237,Cardiology,Cardiac Rehab & Wellness,2023-12-01,2023-12-28,2024-01-10,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234633,Brown,Bruce,A1238,Cardiology,Ward FHH,2023-10-01,2023-10-28,2023-11-05,3,3,3,3,3,3,3,3,"No, there were no professionalism issues",,3,
+1234634,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Obstetric - PLC,2023-08-05,2023-08-05,2023-08-07,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234635,Doe,John,A1234,Peds (Core),Elective (CBD),2023-05-01,2023-05-28,2023-06-05,3,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234636,Wayn,Mary,A1236,Diag & Mol Path,PGME Teacher Assessment,2023-02-10,2023-02-17,2023-02-25,,,,,,,,,,,,
+1234637,Lane,Mary,A1235,ER (CCFP),Emergency,2023-07-01,2023-07-01,2023-07-15,2,5,1,4,3,No Data,4,5,"No, there were no professionalism issues",,4,
+1234638,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Adult - Peter Lougheed Centre - Foundations,2023-08-20,2023-08-20,2023-09-30,3,4,2,2,1,1,3,2,"Yes, there were professionalism issues",Felt ignored during procedure.,2,
+1234639,Brown,Bruce,A1238,Int Med Postgrad,Cardiac Care Unit Purple,2023-11-01,2023-11-08,2023-12-15,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234640,Doe,John,A1234,FM,Pediatrics PLC,2024-02-01,2024-02-28,2024-03-05,4,4,4,4,4,4,4,4,"No, there were no professionalism issues",N/a,4,
+1234641,Anson,Claire,A1240,Family Practice Anesthesia,FPA Adult Anesthesia PLC,2023-10-10,2023-10-10,2023-10-25,5,5,5,5,5,No Data,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234642,Snow,Ken,A1239,Diag & Clinical Path,Anatomic pathology signout DSC,2023-07-12,2023-07-12,2023-07-19,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234643,Lane,Mary,A1235,ER (CCFP),Emergency,2023-12-05,2023-12-05,2023-12-20,2,5,3,3,5,4,5,5,"No, there were no professionalism issues",,5,
+1234644,Brown,Bruce,A1238,Cardiology,Ward FHH,2023-06-15,2023-07-12,2023-07-15,3,3,3,3,3,3,3,3,"No, there were no professionalism issues",,3,
+1234645,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Vascular-PLC,2023-02-05,2023-02-05,2023-02-14,2,4,1,5,4,No Data,4,No Data,"No, there were no professionalism issues",,4,
+1234646,Doe,John,A1234,Peds (Core),Normal Newborn (CBD),2023-01-15,2023-01-28,2023-02-05,4,5,5,4,5,4,4,4,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234647,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Obstetric - PLC,2023-11-20,2023-11-20,2023-11-22,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234648,Smith,Peter,A1237,Cardiology,Cardiac Rehab & Wellness,2023-03-10,2023-04-05,2023-04-20,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",N/A,5,
+1234649,Brown,Bruce,A1238,Int Med Postgrad,Cardiac Care Unit PLC,2023-04-12,2023-04-12,2023-04-12,3,3,3,3,3,3,3,3,"No, there were no professionalism issues",,3,
+1234650,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Adult - Peter Lougheed Centre - Foundations,2023-01-20,2023-01-20,2023-02-28,2,5,5,4,5,5,5,5,"No, there were no professionalism issues",,5,
+1234651,Lane,Mary,A1235,ER (CCFP),Emergency,2023-10-15,2023-10-15,2023-10-30,2,5,1,4,5,5,5,5,"No, there were no professionalism issues",,5,
+1234652,Doe,John,A1234,FM,FM-CHILD +,2023-12-15,2024-01-10,2024-01-12,4,5,5,4,5,5,5,No Data,"No, there were no professionalism issues",n/a,5,"Yes, they should be considered for a teaching award"
+1234653,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Regional - PLC,2023-09-01,2023-09-01,2023-10-05,2,5,5,5,5,No Data,4,No Data,"No, there were no professionalism issues",,5,
+1234654,Brown,Bruce,A1238,Int Med Postgrad,Cardiac Care Unit Purple,2023-02-20,2023-02-27,2023-03-15,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",NA,5,"Yes, they should be considered for a teaching award"
+1234655,Wayn,Mary,A1236,Diag & Mol Path,PGME Teacher Assessment,2023-06-05,2023-06-12,2023-06-15,,,,,,,,,,,,
+1234656,Anson,Claire,A1240,Family Practice Anesthesia,FPA OB Anesthesia PLC,2023-07-25,2023-07-25,2023-08-15,2,5,5,4,5,No Data,5,No Data,"No, there were no professionalism issues",,4,
+1234657,Doe,John,A1234,Peds (Core),JR Consult PLC (CBD),2023-03-01,2023-03-28,2023-04-15,3,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234658,Lane,Mary,A1235,ER (CCFP),Emergency,2023-05-10,2023-05-10,2023-05-25,2,4,2,3,4,No Data,4,5,"No, there were no professionalism issues",,4,
+1234659,Snow,Ken,A1239,Diag & Clinical Path,Anatomic pathology signout DSC,2023-02-14,2023-02-14,2023-02-21,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234660,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Obstetric - PLC,2023-04-25,2023-04-25,2023-05-10,2,5,1,4,4,5,5,5,"No, there were no professionalism issues",,4,
+1234661,Brown,Bruce,A1238,Cardiology,Cardiac Rehab & Wellness,2023-08-15,2023-09-10,2023-09-14,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234662,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Adult - Peter Lougheed Centre,2023-03-15,2023-03-15,2023-03-17,4,5,1,5,5,5,4,No Data,"No, there were no professionalism issues",,4,
+1234663,Doe,John,A1234,FM,Pediatrics PLC,2023-09-10,2023-10-08,2023-10-14,4,5,5,5,4,5,4,No Data,"No, there were no professionalism issues",,4,
+1234664,Smith,Peter,A1237,Cardiology,Cardiac Rehab & Wellness,2023-01-25,2023-02-20,2023-03-05,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",N/A,5,
+1234665,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Vascular-PLC,2023-12-10,2023-12-10,2023-12-19,2,4,1,5,4,No Data,4,No Data,"No, there were no professionalism issues",,4,
+1234666,Lane,Mary,A1235,ER (CCFP),Emergency,2023-02-20,2023-02-20,2023-03-05,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234667,Brown,Bruce,A1238,Int Med Postgrad,Cardiac Care Unit Purple,2023-07-20,2023-07-27,2023-08-15,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",NA,5,"Yes, they should be considered for a teaching award"
+1234668,Anson,Claire,A1240,Family Practice Anesthesia,FPA OB Anesthesia PLC,2023-11-05,2023-11-05,2023-11-25,2,5,5,4,5,No Data,5,No Data,"No, there were no professionalism issues",,5,
+1234669,Doe,John,A1234,Peds (Core),Elective (CBD),2023-10-15,2023-11-12,2023-11-20,3,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234670,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Adult - Peter Lougheed Centre - Foundations,2023-06-01,2023-06-01,2023-07-10,2,5,5,4,5,5,5,5,"No, there were no professionalism issues",,5,
+1234671,Lane,Mary,A1235,ER (CCFP),Emergency,2023-11-15,2023-11-15,2023-11-30,2,5,1,4,5,5,5,5,"No, there were no professionalism issues",,5,
+1234672,Brown,Bruce,A1238,Cardiology,Ward FHH,2024-01-10,2024-02-05,2024-02-10,3,3,3,3,3,3,3,3,"No, there were no professionalism issues",,3,
+1234673,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Obstetric - PLC,2023-06-15,2023-06-15,2023-06-17,5,5,5,5,5,No Data,5,No Data,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234674,Doe,John,A1234,FM,Pediatrics PLC,2023-12-01,2023-12-28,2024-01-05,4,4,4,4,4,4,4,4,"No, there were no professionalism issues",N/a,4,
+1234675,Snow,Ken,A1239,Diag & Clinical Path,Anatomic pathology signout DSC,2023-09-20,2023-09-20,2023-09-27,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234676,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Regional - PLC,2024-01-05,2024-01-05,2024-02-10,2,5,5,5,5,No Data,4,No Data,"No, there were no professionalism issues",,5,
+1234677,Smith,Peter,A1237,Cardiology,Cardiac Rehab & Wellness,2023-10-25,2023-11-20,2023-12-05,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234678,Brown,Bruce,A1238,Int Med Postgrad,Cardiac Care Unit Purple,2023-12-10,2023-12-17,2024-01-10,2,5,5,No Data,5,5,5,5,"No, there were no professionalism issues",,5,
+1234679,Anson,Claire,A1240,Family Practice Anesthesia,FPA Adult Anesthesia PLC,2023-04-05,2023-04-05,2023-04-20,5,5,5,5,5,No Data,5,5,"No, there were no professionalism issues",,5,
+1234680,Lane,Mary,A1235,ER (CCFP),Emergency,2023-04-10,2023-04-10,2023-04-25,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234681,Wayn,Mary,A1236,Diag & Mol Path,PGME Teacher Assessment,2023-11-10,2023-11-17,2023-11-20,,,,,,,,,,,,"Yes, they should be considered for a teaching award"
+1234682,Doe,John,A1234,Peds (Core),Normal Newborn (CBD),2023-10-01,2023-10-14,2023-10-20,4,5,5,4,5,4,4,4,"No, there were no professionalism issues",,4,
+1234683,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Adult - Peter Lougheed Centre - Foundations,2023-09-10,2023-09-10,2023-10-15,2,5,1,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234684,Brown,Bruce,A1238,Int Med Postgrad,Cardiac Care Unit PLC,2023-08-20,2023-08-20,2023-08-20,3,3,3,3,3,3,3,3,"No, there were no professionalism issues",,3,
+1234685,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Obstetric - PLC,2023-09-15,2023-09-15,2023-10-01,2,5,1,4,4,5,5,5,"No, there were no professionalism issues",,4,
+1234686,Lane,Mary,A1235,ER (CCFP),Emergency,2023-09-25,2023-09-25,2023-10-10,2,5,2,4,4,No Data,4,5,"No, there were no professionalism issues",,4,
+1234687,Doe,John,A1234,FM,Pediatrics PLC,2023-02-05,2023-03-05,2023-03-10,4,4,4,4,4,4,4,4,"No, there were no professionalism issues",N/a,4,
+1234688,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Vascular-PLC,2023-04-18,2023-04-18,2023-05-01,2,4,1,5,4,No Data,4,No Data,"No, there were no professionalism issues",,4,
+1234689,Brown,Bruce,A1238,Cardiology,Ward FHH,2023-03-20,2023-04-15,2023-04-18,3,3,3,3,3,3,3,3,"No, there were no professionalism issues",,3,
+1234690,Snow,Ken,A1239,Diag & Clinical Path,Anatomic pathology signout DSC,2024-01-10,2024-01-10,2024-01-17,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,
+1234691,Anson,Claire,A1240,Family Practice Anesthesia,FPA OB Anesthesia PLC,2024-01-05,2024-01-05,2024-01-25,2,5,5,4,5,No Data,5,No Data,"No, there were no professionalism issues",,5,
+1234692,Smith,Peter,A1237,Cardiology,Cardiac Rehab & Wellness,2023-05-15,2023-06-10,2023-06-15,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234693,Doe,John,A1234,Peds (Core),JR Consult PLC (CBD),2023-06-20,2023-07-18,2023-08-01,3,5,5,5,5,5,5,5,"Yes, there were professionalism issues",Instructor was late often.,4,
+1234694,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Adult - Peter Lougheed Centre - Foundations,2023-12-05,2023-12-05,2024-01-10,2,5,5,4,5,5,5,5,"No, there were no professionalism issues",,5,
+1234695,Lane,Mary,A1235,ER (CCFP),Emergency,2023-06-10,2023-06-10,2023-06-25,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234696,Brown,Bruce,A1238,Int Med Postgrad,Cardiac Care Unit Purple,2023-01-10,2023-01-17,2023-02-10,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",NA,5,"Yes, they should be considered for a teaching award"
+1234697,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Obstetric - PLC,2023-12-15,2023-12-15,2023-12-16,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
+1234698,Doe,John,A1234,FM,FM-CHILD +,2023-04-15,2023-05-12,2023-05-15,4,5,5,4,5,5,5,No Data,"No, there were no professionalism issues",n/a,5,"Yes, they should be considered for a teaching award"
+1234699,Anson,Claire,A1240,"Anesthesiology, Perioperative and Pain Medicine",Anesthesia - Regional - PLC,2023-02-25,2023-02-25,2023-03-20,2,5,5,5,5,No Data,4,No Data,"No, there were no professionalism issues",,5,
+1234700,Brown,Bruce,A1238,Cardiology,Cardiac Rehab & Wellness,2023-05-01,2023-05-28,2023-06-05,2,5,5,5,5,5,5,5,"No, there were no professionalism issues",,5,"Yes, they should be considered for a teaching award"
